@@ -1,0 +1,154 @@
+﻿{
+    "sku":  "B0H2H7J9YX",
+    "referenceFolder":  "E:\\亚马逊\\模仿\\B0H2H7J9YX\\模仿图",
+    "productFolder":  "E:\\亚马逊\\模仿\\B0H2H7J9YX\\产品图",
+    "tasks":  [
+                  {
+                      "id":  "main-01-2000x2000",
+                      "status":  "pending",
+                      "referenceImage":  "reference/1.jpg",
+                      "productImage":  "product/IMG_5608.JPG",
+                      "prompt":  "Use the uploaded product photo and reference image to generate one new Amazon US main product image, 2000x2000px, square. Product: black center console armrest lid / console lid replacement. Keep the product real, not deformed, with accurate black leather texture, stitching, plastic latch, and rectangular tray opening. White or very light studio background, premium clean Amazon main image style, product occupies about 85% of the canvas, no props, no hands, no car interior, no brand/logo/watermark. Keep replacement text exactly if text is used: 0227083AA L0227083AA. Do not copy the reference brush banner or typography. If adding small text, use unified bold condensed uppercase automotive sans-serif, title color black or dark charcoal only, no random fonts."
+                  },
+                  {
+                      "id":  "main-02-2000x2000",
+                      "status":  "pending",
+                      "referenceImage":  "reference/2.jpg",
+                      "productImage":  "product/IMG_5619.JPG",
+                      "prompt":  "Generate one new Amazon US main product image, 2000x2000px. Use the uploaded product image as the true product reference. Show the black center console armrest lid from a clear front three-quarter angle on a pure white background. Keep leather grain, white stitching, tray recess, silver latch, and underside fit structure accurate. No infographic boxes, no green borders, no copied reference layout, no brand/logo/watermark, no lifestyle scene. Product must be sharp, centered, realistic, and not distorted."
+                  },
+                  {
+                      "id":  "main-03-2000x2000",
+                      "status":  "pending",
+                      "referenceImage":  "reference/3.jpg",
+                      "productImage":  "product/IMG_5620.JPG",
+                      "prompt":  "Create one Amazon US main product image, 2000x2000px. Use the product photo only for product accuracy. Show the underside of the center console armrest lid clearly, including black plastic ribs, screw points, mounting tabs, and latch structure. White background, no text except optional tiny part identity, no icons, no green warning bar, no copied bottom icon strip, no brand/logo/watermark. Keep all shapes real and not warped."
+                  },
+                  {
+                      "id":  "main-04-2000x2000",
+                      "status":  "pending",
+                      "referenceImage":  "reference/4.jpg",
+                      "productImage":  "product/IMG_5626.JPG",
+                      "prompt":  "Generate one clean Amazon US main image, 2000x2000px. Product is a black center console armrest lid replacement. Show the product isolated on white, slightly elevated shadow, no check marks, no X marks, no car interior collage, no copied compatibility layout. Keep the silver latch, rectangular opening, black leather surface, and stitching accurate. No brand name, no logo, no seller identity, no watermark."
+                  },
+                  {
+                      "id":  "main-05-2000x2000",
+                      "status":  "pending",
+                      "referenceImage":  "reference/5.jpg",
+                      "productImage":  "product/IMG_5635.JPG",
+                      "prompt":  "Create one Amazon main product image, 2000x2000px. Use the uploaded product photo as the source. Show the armrest lid replacement with a premium isolated studio look, black leather texture visible, white stitching sharp, latch and tray opening visible. Do not include the truck image from the reference, do not include fitment text, no green background, no brand/logo/watermark. Product only, realistic and not deformed."
+                  },
+                  {
+                      "id":  "main-06-2000x2000",
+                      "status":  "pending",
+                      "referenceImage":  "reference/6.jpg",
+                      "productImage":  "product/IMG_5644.JPG",
+                      "prompt":  "Generate one Amazon US main image, 2000x2000px. Display the center console armrest lid replacement alone on a pure white background. Keep product dimensions, black padded leather surface, stitches, and latch detail accurate. No person, no arm, no blue arrows, no logo, no copied lifestyle scene, no text. Use realistic product photography lighting and a soft natural shadow."
+                  },
+                  {
+                      "id":  "main-07-2000x2000",
+                      "status":  "pending",
+                      "referenceImage":  "reference/7.jpg",
+                      "productImage":  "product/IMG_5646.JPG",
+                      "prompt":  "Create one square Amazon main image, 2000x2000px. Show the black center console armrest lid replacement from a premium top-front angle on white background. Keep rectangular tray area, latch, rounded cushion shape, leather grain, and stitching accurate. Do not copy the reference split lifestyle layout, no car interior background, no gray overlay, no brand/logo/watermark. Product must be centered and clear."
+                  },
+                  {
+                      "id":  "desktop-01-1939x811",
+                      "status":  "pending",
+                      "referenceImage":  "reference/1.jpg",
+                      "productImage":  "product/IMG_5608.JPG",
+                      "prompt":  "Reference the uploaded image and product photo. Generate one Amazon A+ desktop banner, 1939x811px. Product: center console armrest lid replacement. Keep product real and not deformed. Style: black, red, white; modern premium automotive aftermarket. Background must be completely different from the reference, use dark carbon fiber / studio garage atmosphere, not white brush paint. Body text layout must be different. Title typography lock: bold condensed uppercase automotive sans-serif, same title size, weight, line height, top-left title area, visual title height, and color rule across this set. Main title white #FFFFFF; only one accent word red #E21B1B. Do not auto-scale titles. Fitment and OE text lock: copy all fitment years, vehicle models, model variants, OE/OEM/replacement numbers, and warning text exactly as shown in the reference image if present. Do not summarize, correct, reorder, translate, add, remove, or rewrite protected text. No brand/logo/seller/watermark. Use a different icon style.\n\nTitle: OE STYLE REPLACEMENT\nEnglish copy:\nReplace\n0227083AA L0227083AA\nCenter Console Armrest Lid\nBuilt for a clean factory-style replacement"
+                  },
+                  {
+                      "id":  "desktop-02-1939x811",
+                      "status":  "pending",
+                      "referenceImage":  "reference/2.jpg",
+                      "productImage":  "product/IMG_5619.JPG",
+                      "prompt":  "Reference the uploaded image and product photo. Generate one Amazon A+ desktop banner, 1939x811px. Keep the black center console armrest lid product real and not deformed. Use black, red, white automotive ecommerce style. Background and body layout must be completely different from the reference; do not copy green borders, white empty layout, or staggered photo boxes. Title typography lock: same bold condensed uppercase font, fixed title size, fixed top-left title area, white #FFFFFF with one red #E21B1B accent only. Use one unified body font size system. No brand/logo/watermark. Use a new icon/callout system.\n\nTitle: PRODUCT DETAILS\nEnglish copy:\nHigh Quality Leather\nDurable Plastic Base\nPrecise Factory-Style Fit\nComfortable Arm Support"
+                  },
+                  {
+                      "id":  "desktop-03-1939x811",
+                      "status":  "pending",
+                      "referenceImage":  "reference/3.jpg",
+                      "productImage":  "product/IMG_5620.JPG",
+                      "prompt":  "Reference the uploaded image and product photo. Generate one Amazon A+ desktop banner, 1939x811px. Keep the underside structure accurate and not deformed. Black/red/white premium automotive style. Background must be different from the reference; do not copy green header, green footer, large chevrons, or bottom white icons. Body layout must be different. Title typography lock: fixed bold condensed uppercase title font, fixed size and color rule across set, main title white #FFFFFF, one red #E21B1B accent only. Fitment and OE text lock: copy warning text exactly if used. No brand/logo/watermark. Use different icons.\n\nTitle: CHECK BEFORE PURCHASE\nEnglish copy, keep exactly:\nPLEASE CHECK THE PRODUCT DESCRIPTION OR PART NUMBER, YEAR OF USE, MODEL NUMBER TO CONFIRM COMPATIBILITY\n\nFeature labels:\nEasy Installation\nExcellent Replacement\n1-Year Warranty\nContact Us By Email"
+                  },
+                  {
+                      "id":  "desktop-04-1939x811",
+                      "status":  "pending",
+                      "referenceImage":  "reference/4.jpg",
+                      "productImage":  "product/IMG_5626.JPG",
+                      "prompt":  "Reference the uploaded image and product photo. Generate one Amazon A+ desktop banner, 1939x811px. Keep product real and not deformed. Style: black, red, white. Create a new compatibility-check composition with dark technical panels; do not copy the reference collage, green check, red X icons, or top green note strip. Title typography lock: same bold condensed uppercase title font, fixed title size, same top-left title area, main title white #FFFFFF and one red #E21B1B accent. Fitment and OE text lock: copy all warning text exactly as shown. No brand/logo/watermark.\n\nTitle: CONFIRM FITMENT\nEnglish copy, keep exactly:\nNOTE: PLEASE CHECK THE PRODUCT DESCRIPTION OR PART NUMBER, YEAR OF USE, MODEL NUMBER TO CONFIRM COMPATIBILITY\n\nBody copy:\nMatch the original console style before purchase\nCorrect armrest lid shape required\nCheck part number and model year"
+                  },
+                  {
+                      "id":  "desktop-05-1939x811",
+                      "status":  "pending",
+                      "referenceImage":  "reference/5.jpg",
+                      "productImage":  "product/IMG_5635.JPG",
+                      "prompt":  "Reference the uploaded image and product photo. Generate one Amazon A+ desktop banner, 1939x811px. Keep product real and not deformed. Black/red/white premium automotive aftermarket style. Background, layout, and vehicle image treatment must differ from the reference; do not copy the green wave panel, truck photo style, or product placement. Title typography lock: fixed bold condensed uppercase title font, fixed size, fixed top-left title block, white #FFFFFF with one red #E21B1B accent only. Fitment and OE text lock: the following fitment block must match the reference exactly. No brand/logo/watermark.\n\nTitle: CENTER CONSOLE ARMREST LID\nEnglish copy:\nFITMENT:\n2014-2018 Chevy Silverado 1500 2500 3500\n2014-2018 Chevy Silverado 2500HD 3500HD\n2015-2020 Chevy Suburban\n2015-2020 Chevy Tahoe\n2014-2018 GMC Sierra 1500 2500 3500\n2015 GMC Sierra 2500HD 3500HD\n2015-2020 GMC Yukon\n2015-2020 GMC Yukon XL"
+                  },
+                  {
+                      "id":  "desktop-06-1939x811",
+                      "status":  "pending",
+                      "referenceImage":  "reference/6.jpg",
+                      "productImage":  "product/IMG_5644.JPG",
+                      "prompt":  "Reference the uploaded image and product photo. Generate one Amazon A+ desktop banner, 1939x811px. Keep product real and not deformed in an installed center-console usage scene. Black/red/white style. Do not copy the person pose, blue arrows, blue lower banner, or YONGTO logo. Remove all brand/logo/seller/watermark. Create a different comfort demonstration layout with red accent glow and new callout cards. Title typography lock: same bold condensed uppercase title font, fixed title size, fixed title area, main title white #FFFFFF, one accent word red #E21B1B.\n\nTitle: COMFORTABLE ARMREST\nEnglish copy:\nHigh grade PU leather surface\nSoft and comfortable place for your arms\nStable support for daily driving"
+                  },
+                  {
+                      "id":  "desktop-07-1939x811",
+                      "status":  "pending",
+                      "referenceImage":  "reference/7.jpg",
+                      "productImage":  "product/IMG_5646.JPG",
+                      "prompt":  "Reference the uploaded image and product photo. Generate one Amazon A+ desktop banner, 1939x811px. Keep the center console armrest lid product real and not deformed. Use a dark premium automotive interior background with black/red/white design. Do not copy the reference split white/gray lifestyle layout or faded overlay. Title typography lock: fixed bold condensed uppercase font, fixed title size, fixed line height, fixed top-left title area, white #FFFFFF title with one red #E21B1B accent. No brand/logo/watermark. Use a different callout style.\n\nTitle: FACTORY-STYLE UPGRADE\nEnglish copy:\nClean replacement appearance\nFits the original console position\nLeather texture with neat stitching\nBuilt for everyday interior use"
+                  },
+                  {
+                      "id":  "mobile-01-4x3",
+                      "status":  "pending",
+                      "referenceImage":  "reference/1.jpg",
+                      "productImage":  "product/IMG_5608.JPG",
+                      "prompt":  "Generate one Amazon mobile A+ image, 4:3 ratio, high resolution. Use uploaded reference and product photo. Product: black center console armrest lid replacement, keep real and not deformed. Black/red/white premium automotive style. Background must be different from reference; body text layout must be different. Title typography lock: same bold condensed uppercase title font, fixed title size and top-left title area across mobile set, main title white #FFFFFF, one red #E21B1B accent only. No brand/logo/watermark.\n\nTitle: OE STYLE REPLACEMENT\nCopy:\nReplace\n0227083AA L0227083AA\nCenter Console Armrest Lid"
+                  },
+                  {
+                      "id":  "mobile-02-4x3",
+                      "status":  "pending",
+                      "referenceImage":  "reference/2.jpg",
+                      "productImage":  "product/IMG_5619.JPG",
+                      "prompt":  "Generate one Amazon mobile A+ image, 4:3 ratio, high resolution. Keep center console armrest lid real and not deformed. Use black/red/white style. Do not copy green borders or reference photo-box layout. Title typography lock: fixed bold condensed uppercase font, fixed size, fixed title color rule, main title white #FFFFFF and one red #E21B1B accent. No brand/logo/watermark. Use new detail cards.\n\nTitle: PRODUCT DETAILS\nCopy:\nHigh Quality Leather\nDurable Plastic Base\nPrecise Factory-Style Fit"
+                  },
+                  {
+                      "id":  "mobile-03-4x3",
+                      "status":  "pending",
+                      "referenceImage":  "reference/3.jpg",
+                      "productImage":  "product/IMG_5620.JPG",
+                      "prompt":  "Generate one Amazon mobile A+ image, 4:3 ratio. Show underside structure accurately. Black/red/white automotive style. Do not copy the green top bar, bottom icon strip, or chevrons. Title typography lock: fixed bold condensed uppercase title font and size, white #FFFFFF with one red #E21B1B accent only. Fitment/warning text lock: keep warning text exactly if used. No brand/logo/watermark.\n\nTitle: CHECK BEFORE PURCHASE\nCopy, keep exactly:\nPLEASE CHECK THE PRODUCT DESCRIPTION OR PART NUMBER, YEAR OF USE, MODEL NUMBER TO CONFIRM COMPATIBILITY"
+                  },
+                  {
+                      "id":  "mobile-04-4x3",
+                      "status":  "pending",
+                      "referenceImage":  "reference/4.jpg",
+                      "productImage":  "product/IMG_5626.JPG",
+                      "prompt":  "Generate one Amazon mobile A+ image, 4:3 ratio. Keep product real and not deformed. Build a new compatibility check visual in black/red/white; do not copy green check, red X, or the reference collage layout. Title typography lock: same bold condensed uppercase title font, fixed title size, fixed top-left area, main title white #FFFFFF, one red #E21B1B accent only. No brand/logo/watermark.\n\nTitle: CONFIRM FITMENT\nCopy, keep exactly:\nNOTE: PLEASE CHECK THE PRODUCT DESCRIPTION OR PART NUMBER, YEAR OF USE, MODEL NUMBER TO CONFIRM COMPATIBILITY"
+                  },
+                  {
+                      "id":  "mobile-05-4x3",
+                      "status":  "pending",
+                      "referenceImage":  "reference/5.jpg",
+                      "productImage":  "product/IMG_5635.JPG",
+                      "prompt":  "Generate one Amazon mobile A+ image, 4:3 ratio. Use black/red/white premium automotive style and a new layout, not the reference green wave panel or truck composition. Keep product real and not deformed. Fitment and OE text lock: copy the fitment block exactly as below; do not change years, models, spacing, or wording. Title typography lock: fixed bold condensed uppercase title, white #FFFFFF with one red #E21B1B accent. No brand/logo/watermark.\n\nTitle: CENTER CONSOLE ARMREST LID\nFITMENT:\n2014-2018 Chevy Silverado 1500 2500 3500\n2014-2018 Chevy Silverado 2500HD 3500HD\n2015-2020 Chevy Suburban\n2015-2020 Chevy Tahoe\n2014-2018 GMC Sierra 1500 2500 3500\n2015 GMC Sierra 2500HD 3500HD\n2015-2020 GMC Yukon\n2015-2020 GMC Yukon XL"
+                  },
+                  {
+                      "id":  "mobile-06-4x3",
+                      "status":  "pending",
+                      "referenceImage":  "reference/6.jpg",
+                      "productImage":  "product/IMG_5644.JPG",
+                      "prompt":  "Generate one Amazon mobile A+ image, 4:3 ratio. Create a new comfort/usage visual for the center console armrest lid. Keep product real and not deformed. Do not copy the person pose, blue arrows, blue banner, or YONGTO logo. No brand/logo/watermark. Black/red/white style. Title typography lock: fixed bold condensed uppercase title font and size, main title white #FFFFFF, one red #E21B1B accent only.\n\nTitle: COMFORTABLE ARMREST\nCopy:\nHigh grade PU leather surface\nSoft and comfortable place for your arms\nStable support for daily driving"
+                  },
+                  {
+                      "id":  "mobile-07-4x3",
+                      "status":  "pending",
+                      "referenceImage":  "reference/7.jpg",
+                      "productImage":  "product/IMG_5646.JPG",
+                      "prompt":  "Generate one Amazon mobile A+ image, 4:3 ratio. Keep center console armrest lid real and not deformed. Use a new dark red/black automotive interior composition; do not copy the reference split white/gray layout or faded overlay. Title typography lock: same bold condensed uppercase font, fixed title size, fixed top-left title area, white #FFFFFF with one red #E21B1B accent only. No brand/logo/watermark.\n\nTitle: FACTORY-STYLE UPGRADE\nCopy:\nClean replacement appearance\nFits the original console position\nLeather texture with neat stitching"
+                  }
+              ]
+}
