@@ -128,7 +128,12 @@
 <body>
   <header>
     <h1>B0H2H7J9YX GPT 生图任务包</h1>
-    <div class="hint">账号密码保护页面。每条任务含 1 张参考图 + 1 张产品图 + 1 条口令。建议逐条复制到 ChatGPT 新对话生成。</div>
+    <div class="hint">公开任务页面。每条任务含 1 张参考图 + 1 张产品图 + 1 条口令。可以先复制总控口令给 ChatGPT，让它读取 tasks.json 后按 3 套顺序处理。</div>
+    <div class="actions">
+      <button class="primary" onclick="copyMasterPrompt()">复制总控口令</button>
+      <a class="btn" href="chatgpt_master_prompt.txt" target="_blank">打开总控口令 TXT</a>
+      <a class="btn" href="tasks.json" target="_blank">打开 tasks.json</a>
+    </div>
   </header>
   <main id="app"></main>
   <div id="toast" class="toast"></div>
@@ -145,6 +150,11 @@
     async function copyText(text) {
       await navigator.clipboard.writeText(text);
       toast("已复制");
+    }
+
+    async function copyMasterPrompt() {
+      const response = await fetch("chatgpt_master_prompt.txt");
+      await copyText(await response.text());
     }
 
     async function copyImage(src) {
