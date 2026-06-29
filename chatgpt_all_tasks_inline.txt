@@ -1,0 +1,273 @@
+﻿请按下面任务顺序生成全部图片。不要读取外部 JSON，不需要解析网页；每个任务已经给出参考图链接、产品图链接和完整口令。
+
+总规则：先生成 7 张主图（2000x2000），再生成 7 张 A+电脑端（1939x811），最后生成 7 张移动端（4:3）。每个任务使用对应的参考图链接 + 产品图链接 + 口令。保持产品不变形，不能出现参考图品牌/logo/水印，背景、排版、图标不能照搬参考图。
+
+============================================================
+任务ID：main-01-2000x2000
+图片类型：主图 2000x2000
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/1.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5608.JPG
+生图口令：
+Use the uploaded product photo and reference image to generate one new Amazon US main product image, 2000x2000px, square. Product: black center console armrest lid / console lid replacement. Keep the product real, not deformed, with accurate black leather texture, stitching, plastic latch, and rectangular tray opening. White or very light studio background, premium clean Amazon main image style, product occupies about 85% of the canvas, no props, no hands, no car interior, no brand/logo/watermark. Keep replacement text exactly if text is used: 0227083AA L0227083AA. Do not copy the reference brush banner or typography. If adding small text, use unified bold condensed uppercase automotive sans-serif, title color black or dark charcoal only, no random fonts.
+
+============================================================
+任务ID：main-02-2000x2000
+图片类型：主图 2000x2000
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/2.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5619.JPG
+生图口令：
+Generate one new Amazon US main product image, 2000x2000px. Use the uploaded product image as the true product reference. Show the black center console armrest lid from a clear front three-quarter angle on a pure white background. Keep leather grain, white stitching, tray recess, silver latch, and underside fit structure accurate. No infographic boxes, no green borders, no copied reference layout, no brand/logo/watermark, no lifestyle scene. Product must be sharp, centered, realistic, and not distorted.
+
+============================================================
+任务ID：main-03-2000x2000
+图片类型：主图 2000x2000
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/3.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5620.JPG
+生图口令：
+Create one Amazon US main product image, 2000x2000px. Use the product photo only for product accuracy. Show the underside of the center console armrest lid clearly, including black plastic ribs, screw points, mounting tabs, and latch structure. White background, no text except optional tiny part identity, no icons, no green warning bar, no copied bottom icon strip, no brand/logo/watermark. Keep all shapes real and not warped.
+
+============================================================
+任务ID：main-04-2000x2000
+图片类型：主图 2000x2000
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/4.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5626.JPG
+生图口令：
+Generate one clean Amazon US main image, 2000x2000px. Product is a black center console armrest lid replacement. Show the product isolated on white, slightly elevated shadow, no check marks, no X marks, no car interior collage, no copied compatibility layout. Keep the silver latch, rectangular opening, black leather surface, and stitching accurate. No brand name, no logo, no seller identity, no watermark.
+
+============================================================
+任务ID：main-05-2000x2000
+图片类型：主图 2000x2000
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/5.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5635.JPG
+生图口令：
+Create one Amazon main product image, 2000x2000px. Use the uploaded product photo as the source. Show the armrest lid replacement with a premium isolated studio look, black leather texture visible, white stitching sharp, latch and tray opening visible. Do not include the truck image from the reference, do not include fitment text, no green background, no brand/logo/watermark. Product only, realistic and not deformed.
+
+============================================================
+任务ID：main-06-2000x2000
+图片类型：主图 2000x2000
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/6.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5644.JPG
+生图口令：
+Generate one Amazon US main image, 2000x2000px. Display the center console armrest lid replacement alone on a pure white background. Keep product dimensions, black padded leather surface, stitches, and latch detail accurate. No person, no arm, no blue arrows, no logo, no copied lifestyle scene, no text. Use realistic product photography lighting and a soft natural shadow.
+
+============================================================
+任务ID：main-07-2000x2000
+图片类型：主图 2000x2000
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/7.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5646.JPG
+生图口令：
+Create one square Amazon main image, 2000x2000px. Show the black center console armrest lid replacement from a premium top-front angle on white background. Keep rectangular tray area, latch, rounded cushion shape, leather grain, and stitching accurate. Do not copy the reference split lifestyle layout, no car interior background, no gray overlay, no brand/logo/watermark. Product must be centered and clear.
+
+============================================================
+任务ID：desktop-01-1939x811
+图片类型：A+电脑端 1939x811
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/1.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5608.JPG
+生图口令：
+Reference the uploaded image and product photo. Generate one Amazon A+ desktop banner, 1939x811px. Product: center console armrest lid replacement. Keep product real and not deformed. Style: black, red, white; modern premium automotive aftermarket. Background must be completely different from the reference, use dark carbon fiber / studio garage atmosphere, not white brush paint. Body text layout must be different. Title typography lock: bold condensed uppercase automotive sans-serif, same title size, weight, line height, top-left title area, visual title height, and color rule across this set. Main title white #FFFFFF; only one accent word red #E21B1B. Do not auto-scale titles. Fitment and OE text lock: copy all fitment years, vehicle models, model variants, OE/OEM/replacement numbers, and warning text exactly as shown in the reference image if present. Do not summarize, correct, reorder, translate, add, remove, or rewrite protected text. No brand/logo/seller/watermark. Use a different icon style.
+
+Title: OE STYLE REPLACEMENT
+English copy:
+Replace
+0227083AA L0227083AA
+Center Console Armrest Lid
+Built for a clean factory-style replacement
+
+============================================================
+任务ID：desktop-02-1939x811
+图片类型：A+电脑端 1939x811
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/2.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5619.JPG
+生图口令：
+Reference the uploaded image and product photo. Generate one Amazon A+ desktop banner, 1939x811px. Keep the black center console armrest lid product real and not deformed. Use black, red, white automotive ecommerce style. Background and body layout must be completely different from the reference; do not copy green borders, white empty layout, or staggered photo boxes. Title typography lock: same bold condensed uppercase font, fixed title size, fixed top-left title area, white #FFFFFF with one red #E21B1B accent only. Use one unified body font size system. No brand/logo/watermark. Use a new icon/callout system.
+
+Title: PRODUCT DETAILS
+English copy:
+High Quality Leather
+Durable Plastic Base
+Precise Factory-Style Fit
+Comfortable Arm Support
+
+============================================================
+任务ID：desktop-03-1939x811
+图片类型：A+电脑端 1939x811
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/3.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5620.JPG
+生图口令：
+Reference the uploaded image and product photo. Generate one Amazon A+ desktop banner, 1939x811px. Keep the underside structure accurate and not deformed. Black/red/white premium automotive style. Background must be different from the reference; do not copy green header, green footer, large chevrons, or bottom white icons. Body layout must be different. Title typography lock: fixed bold condensed uppercase title font, fixed size and color rule across set, main title white #FFFFFF, one red #E21B1B accent only. Fitment and OE text lock: copy warning text exactly if used. No brand/logo/watermark. Use different icons.
+
+Title: CHECK BEFORE PURCHASE
+English copy, keep exactly:
+PLEASE CHECK THE PRODUCT DESCRIPTION OR PART NUMBER, YEAR OF USE, MODEL NUMBER TO CONFIRM COMPATIBILITY
+
+Feature labels:
+Easy Installation
+Excellent Replacement
+1-Year Warranty
+Contact Us By Email
+
+============================================================
+任务ID：desktop-04-1939x811
+图片类型：A+电脑端 1939x811
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/4.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5626.JPG
+生图口令：
+Reference the uploaded image and product photo. Generate one Amazon A+ desktop banner, 1939x811px. Keep product real and not deformed. Style: black, red, white. Create a new compatibility-check composition with dark technical panels; do not copy the reference collage, green check, red X icons, or top green note strip. Title typography lock: same bold condensed uppercase title font, fixed title size, same top-left title area, main title white #FFFFFF and one red #E21B1B accent. Fitment and OE text lock: copy all warning text exactly as shown. No brand/logo/watermark.
+
+Title: CONFIRM FITMENT
+English copy, keep exactly:
+NOTE: PLEASE CHECK THE PRODUCT DESCRIPTION OR PART NUMBER, YEAR OF USE, MODEL NUMBER TO CONFIRM COMPATIBILITY
+
+Body copy:
+Match the original console style before purchase
+Correct armrest lid shape required
+Check part number and model year
+
+============================================================
+任务ID：desktop-05-1939x811
+图片类型：A+电脑端 1939x811
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/5.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5635.JPG
+生图口令：
+Reference the uploaded image and product photo. Generate one Amazon A+ desktop banner, 1939x811px. Keep product real and not deformed. Black/red/white premium automotive aftermarket style. Background, layout, and vehicle image treatment must differ from the reference; do not copy the green wave panel, truck photo style, or product placement. Title typography lock: fixed bold condensed uppercase title font, fixed size, fixed top-left title block, white #FFFFFF with one red #E21B1B accent only. Fitment and OE text lock: the following fitment block must match the reference exactly. No brand/logo/watermark.
+
+Title: CENTER CONSOLE ARMREST LID
+English copy:
+FITMENT:
+2014-2018 Chevy Silverado 1500 2500 3500
+2014-2018 Chevy Silverado 2500HD 3500HD
+2015-2020 Chevy Suburban
+2015-2020 Chevy Tahoe
+2014-2018 GMC Sierra 1500 2500 3500
+2015 GMC Sierra 2500HD 3500HD
+2015-2020 GMC Yukon
+2015-2020 GMC Yukon XL
+
+============================================================
+任务ID：desktop-06-1939x811
+图片类型：A+电脑端 1939x811
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/6.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5644.JPG
+生图口令：
+Reference the uploaded image and product photo. Generate one Amazon A+ desktop banner, 1939x811px. Keep product real and not deformed in an installed center-console usage scene. Black/red/white style. Do not copy the person pose, blue arrows, blue lower banner, or YONGTO logo. Remove all brand/logo/seller/watermark. Create a different comfort demonstration layout with red accent glow and new callout cards. Title typography lock: same bold condensed uppercase title font, fixed title size, fixed title area, main title white #FFFFFF, one accent word red #E21B1B.
+
+Title: COMFORTABLE ARMREST
+English copy:
+High grade PU leather surface
+Soft and comfortable place for your arms
+Stable support for daily driving
+
+============================================================
+任务ID：desktop-07-1939x811
+图片类型：A+电脑端 1939x811
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/7.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5646.JPG
+生图口令：
+Reference the uploaded image and product photo. Generate one Amazon A+ desktop banner, 1939x811px. Keep the center console armrest lid product real and not deformed. Use a dark premium automotive interior background with black/red/white design. Do not copy the reference split white/gray lifestyle layout or faded overlay. Title typography lock: fixed bold condensed uppercase font, fixed title size, fixed line height, fixed top-left title area, white #FFFFFF title with one red #E21B1B accent. No brand/logo/watermark. Use a different callout style.
+
+Title: FACTORY-STYLE UPGRADE
+English copy:
+Clean replacement appearance
+Fits the original console position
+Leather texture with neat stitching
+Built for everyday interior use
+
+============================================================
+任务ID：mobile-01-4x3
+图片类型：移动端 4:3
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/1.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5608.JPG
+生图口令：
+Generate one Amazon mobile A+ image, 4:3 ratio, high resolution. Use uploaded reference and product photo. Product: black center console armrest lid replacement, keep real and not deformed. Black/red/white premium automotive style. Background must be different from reference; body text layout must be different. Title typography lock: same bold condensed uppercase title font, fixed title size and top-left title area across mobile set, main title white #FFFFFF, one red #E21B1B accent only. No brand/logo/watermark.
+
+Title: OE STYLE REPLACEMENT
+Copy:
+Replace
+0227083AA L0227083AA
+Center Console Armrest Lid
+
+============================================================
+任务ID：mobile-02-4x3
+图片类型：移动端 4:3
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/2.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5619.JPG
+生图口令：
+Generate one Amazon mobile A+ image, 4:3 ratio, high resolution. Keep center console armrest lid real and not deformed. Use black/red/white style. Do not copy green borders or reference photo-box layout. Title typography lock: fixed bold condensed uppercase font, fixed size, fixed title color rule, main title white #FFFFFF and one red #E21B1B accent. No brand/logo/watermark. Use new detail cards.
+
+Title: PRODUCT DETAILS
+Copy:
+High Quality Leather
+Durable Plastic Base
+Precise Factory-Style Fit
+
+============================================================
+任务ID：mobile-03-4x3
+图片类型：移动端 4:3
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/3.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5620.JPG
+生图口令：
+Generate one Amazon mobile A+ image, 4:3 ratio. Show underside structure accurately. Black/red/white automotive style. Do not copy the green top bar, bottom icon strip, or chevrons. Title typography lock: fixed bold condensed uppercase title font and size, white #FFFFFF with one red #E21B1B accent only. Fitment/warning text lock: keep warning text exactly if used. No brand/logo/watermark.
+
+Title: CHECK BEFORE PURCHASE
+Copy, keep exactly:
+PLEASE CHECK THE PRODUCT DESCRIPTION OR PART NUMBER, YEAR OF USE, MODEL NUMBER TO CONFIRM COMPATIBILITY
+
+============================================================
+任务ID：mobile-04-4x3
+图片类型：移动端 4:3
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/4.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5626.JPG
+生图口令：
+Generate one Amazon mobile A+ image, 4:3 ratio. Keep product real and not deformed. Build a new compatibility check visual in black/red/white; do not copy green check, red X, or the reference collage layout. Title typography lock: same bold condensed uppercase title font, fixed title size, fixed top-left area, main title white #FFFFFF, one red #E21B1B accent only. No brand/logo/watermark.
+
+Title: CONFIRM FITMENT
+Copy, keep exactly:
+NOTE: PLEASE CHECK THE PRODUCT DESCRIPTION OR PART NUMBER, YEAR OF USE, MODEL NUMBER TO CONFIRM COMPATIBILITY
+
+============================================================
+任务ID：mobile-05-4x3
+图片类型：移动端 4:3
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/5.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5635.JPG
+生图口令：
+Generate one Amazon mobile A+ image, 4:3 ratio. Use black/red/white premium automotive style and a new layout, not the reference green wave panel or truck composition. Keep product real and not deformed. Fitment and OE text lock: copy the fitment block exactly as below; do not change years, models, spacing, or wording. Title typography lock: fixed bold condensed uppercase title, white #FFFFFF with one red #E21B1B accent. No brand/logo/watermark.
+
+Title: CENTER CONSOLE ARMREST LID
+FITMENT:
+2014-2018 Chevy Silverado 1500 2500 3500
+2014-2018 Chevy Silverado 2500HD 3500HD
+2015-2020 Chevy Suburban
+2015-2020 Chevy Tahoe
+2014-2018 GMC Sierra 1500 2500 3500
+2015 GMC Sierra 2500HD 3500HD
+2015-2020 GMC Yukon
+2015-2020 GMC Yukon XL
+
+============================================================
+任务ID：mobile-06-4x3
+图片类型：移动端 4:3
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/6.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5644.JPG
+生图口令：
+Generate one Amazon mobile A+ image, 4:3 ratio. Create a new comfort/usage visual for the center console armrest lid. Keep product real and not deformed. Do not copy the person pose, blue arrows, blue banner, or YONGTO logo. No brand/logo/watermark. Black/red/white style. Title typography lock: fixed bold condensed uppercase title font and size, main title white #FFFFFF, one red #E21B1B accent only.
+
+Title: COMFORTABLE ARMREST
+Copy:
+High grade PU leather surface
+Soft and comfortable place for your arms
+Stable support for daily driving
+
+============================================================
+任务ID：mobile-07-4x3
+图片类型：移动端 4:3
+参考图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/reference/7.jpg
+产品图链接：https://rancholius.github.io/B0H2H7J9YX-image-pack/product/IMG_5646.JPG
+生图口令：
+Generate one Amazon mobile A+ image, 4:3 ratio. Keep center console armrest lid real and not deformed. Use a new dark red/black automotive interior composition; do not copy the reference split white/gray layout or faded overlay. Title typography lock: same bold condensed uppercase font, fixed title size, fixed top-left title area, white #FFFFFF with one red #E21B1B accent only. No brand/logo/watermark.
+
+Title: FACTORY-STYLE UPGRADE
+Copy:
+Clean replacement appearance
+Fits the original console position
+Leather texture with neat stitching
+
