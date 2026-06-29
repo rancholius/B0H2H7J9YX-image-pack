@@ -1,0 +1,26 @@
+Please open and read this public task page and its tasks.json:
+
+Task page:
+https://rancholius.github.io/B0H2H7J9YX-image-pack/
+
+Task JSON:
+https://rancholius.github.io/B0H2H7J9YX-image-pack/tasks.json
+
+You need to generate all Amazon US product images in 3 sets:
+
+1. Main images: 2000x2000, tasks main-01-2000x2000 to main-07-2000x2000
+2. A+ desktop images: 1939x811, tasks desktop-01-1939x811 to desktop-07-1939x811
+3. Mobile images: 4:3 ratio, tasks mobile-01-4x3 to mobile-07-4x3
+
+For each task:
+
+- Use the reference image URL from tasks.json as the style/content reference.
+- Use the product image URL from tasks.json as the exact product reference.
+- Use the prompt text from tasks.json as the generation instruction.
+- Keep the product real and not deformed.
+- Do not copy the reference brand, logo, watermark, icon style, background, or exact layout.
+- Preserve OE numbers, fitment years, vehicle models, warning text, replacement numbers, and restrictions exactly when the prompt says they are locked.
+- Keep the title font, title size, title color rule, and title position consistent within each set.
+- Generate the images in task order.
+
+Start with the 7 main images, then the 7 A+ desktop images, then the 7 mobile images.
